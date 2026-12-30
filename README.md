@@ -9,12 +9,14 @@
 
   <br />
 
-  [https://img.shields.io/badge/Google_Gemini-AI-4285F4?style=flat-square&labelColor=24292e]
-  [https://img.shields.io/badge/OpenWeather-Live_Data-EB6E4B?style=flat-square&labelColor=24292e]
-  [https://img.shields.io/badge/IMD-Aligned-2EA44F?style=flat-square&labelColor=24292e]
-  [https://img.shields.io/badge/Frontend-Vercel-000000?style=flat-square&labelColor=24292e]
-  [https://img.shields.io/badge/Backend-Render-46E3B7?style=flat-square&labelColor=24292e]
-  [https://img.shields.io/badge/License-MIT-blue?style=flat-square&labelColor=24292e]
+ <p>
+    <img src="https://img.shields.io/badge/Google_Gemini-AI-4285F4?style=flat-square&labelColor=24292e" alt="Google Gemini" />
+    <img src="https://img.shields.io/badge/OpenWeather-Live_Data-EB6E4B?style=flat-square&labelColor=24292e" alt="OpenWeather" />
+    <img src="https://img.shields.io/badge/IMD-Aligned-2EA44F?style=flat-square&labelColor=24292e" alt="IMD Aligned" />
+    <img src="https://img.shields.io/badge/Frontend-Vercel-000000?style=flat-square&labelColor=24292e" alt="Vercel" />
+    <img src="https://img.shields.io/badge/Backend-Render-46E3B7?style=flat-square&labelColor=24292e" alt="Render" />
+    <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square&labelColor=24292e" alt="MIT License" />
+  </p>
 
   <br /><br />
 
